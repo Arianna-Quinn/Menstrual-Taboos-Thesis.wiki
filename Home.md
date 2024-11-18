@@ -1,6 +1,6 @@
 ## Hi! 
-![](https://tenor.com/fAr85z7U40E.gif)
-Welcome to the repository for my master’s thesis, which is about the prevalence and expression of menstrual taboos, specifically through a human behavioural ecology lens.
+
+### Welcome to the repository for my master’s thesis, which is about the prevalence and expression of menstrual taboos, specifically through a human behavioural ecology lens.
 
 Here you will find:
 
